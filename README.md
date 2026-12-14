@@ -18,6 +18,10 @@ Leia `docs/architecture.md` para ver como as peças se encaixam.
 
 Esqueleto inicial. Ainda não há instalador nem receita pronta de execução; ela entra aos poucos, em commits pequenos, sempre com testes.
 
+## Licença
+
+Apache License 2.0. O texto completo está em `LICENSE`.
+
 ## Como contribuir
 
 Abra uma issue em português com o que você quer resolver. Mudanças pequenas e testadas são bem-vindas. Leia `CLAUDE.md` para as regras do repositório.
